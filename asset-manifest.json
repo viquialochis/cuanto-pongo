@@ -1,18 +1,15 @@
 {
   "files": {
-    "main.css": "/cuanto-pongo/static/css/main.8c3299e2.css",
-    "main.js": "/cuanto-pongo/static/js/main.4c4c22bc.js",
+    "main.css": "/cuanto-pongo/static/css/main.9ca1a2f5.css",
+    "main.js": "/cuanto-pongo/static/js/main.83a63b00.js",
     "static/js/453.aa7d2761.chunk.js": "/cuanto-pongo/static/js/453.aa7d2761.chunk.js",
-    "static/media/1.jpg": "/cuanto-pongo/static/media/1.eda918338d54f6492da7.jpg",
-    "static/media/3.jpg": "/cuanto-pongo/static/media/3.c32f70d7eac07b03497f.jpg",
-    "static/media/2.jpg": "/cuanto-pongo/static/media/2.65c2b61de3501abb66d3.jpg",
     "index.html": "/cuanto-pongo/index.html",
-    "main.8c3299e2.css.map": "/cuanto-pongo/static/css/main.8c3299e2.css.map",
-    "main.4c4c22bc.js.map": "/cuanto-pongo/static/js/main.4c4c22bc.js.map",
+    "main.9ca1a2f5.css.map": "/cuanto-pongo/static/css/main.9ca1a2f5.css.map",
+    "main.83a63b00.js.map": "/cuanto-pongo/static/js/main.83a63b00.js.map",
     "453.aa7d2761.chunk.js.map": "/cuanto-pongo/static/js/453.aa7d2761.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.8c3299e2.css",
-    "static/js/main.4c4c22bc.js"
+    "static/css/main.9ca1a2f5.css",
+    "static/js/main.83a63b00.js"
   ]
 }
