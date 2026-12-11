@@ -1,5 +1,3 @@
-const tecnologias = ['GitHub', 'GitHub Pages', 'VS Code', 'HTML', 'CSS', 'SASS', 'Bootstrap', 'React', 'html2pdf.js'];
-
 export default function Ayuda() {
     return (
         <div className="ayuda">
@@ -24,19 +22,6 @@ export default function Ayuda() {
                     <div className="acordeon-cuerpo">
                         <p>Debajo de los botones se encuenta <kbd>GASTO TOTAL</kbd> en donde vas a podes ver el total gastado y debajo, en <kbd>POR PERSONA</kbd>, lo que debe aportar cada uno de los participantes.</p>
                         <p>En <kbd>DETALLE DE PAGO</kbd> vas a visualizar quién debe saldar deudas con quién para simplificar los cálculos ;).</p>
-                    </div>
-                </details>
-            </div>
-
-            <h2 className="ayuda-subtitulo">Sobre la página</h2>
-            <div className="acordeon">
-                <details open>
-                    <summary>Tecnologías empleadas</summary>
-                    <div className="acordeon-cuerpo">
-                        <p>Las tecnologías son las siguientes:</p>
-                        <ul className="chips">
-                            {tecnologias.map(t => <li key={t}>{t}</li>)}
-                        </ul>
                     </div>
                 </details>
             </div>

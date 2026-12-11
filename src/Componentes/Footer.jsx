@@ -6,7 +6,9 @@ export default function Footer() {
             <div className="pie-interior">
                 <span className="pie-marca">Cuánto Pongo?</span>
                 <div className="pie-links">
-                    <a href="https://www.linkedin.com/in/victoria-alochis/" target="_blank" rel="noreferrer">Contacto</a>
+                    <span className="pie-titulo">Contacto</span>
+                    <a href="https://www.linkedin.com/in/victoria-alochis/" target="_blank" rel="noreferrer">LinkedIn</a>
+                    <a href="https://github.com/viquialochis" target="_blank" rel="noreferrer">GitHub</a>
                 </div>
             </div>
         </footer>
